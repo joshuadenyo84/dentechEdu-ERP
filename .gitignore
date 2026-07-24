@@ -1,0 +1,21 @@
+# Python / Compiled files
+*.py[cod]
+__pycache__/
+*.egg-info/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Django Database
+db.sqlite3
+db.sqlite3-journal
+
+# Media / User Uploads
+students/photos/
+media/
+
+# IDE / Editor files
+.vscode/
+.idea/
